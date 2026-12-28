@@ -1,37 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="C M Yuktha — AI/ML, Computer Vision, EEG/BCI, Full-Stack Systems">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="C M Yuktha — AI/ML Research Engineer: GUI Agents, Eval Validity, Computer Vision">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#060913"/>
+      <stop offset="0%" stop-color="#050811"/>
       <stop offset="55%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
     <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#f8fafc"/>
-      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="60%" stop-color="#e0f2fe"/>
       <stop offset="100%" stop-color="#38bdf8"/>
     </linearGradient>
-    <linearGradient id="cyanFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
-      <stop offset="20%" stop-color="#22d3ee" stop-opacity="0.85"/>
-      <stop offset="80%" stop-color="#38bdf8" stop-opacity="0.85"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    <linearGradient id="bandFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.04"/>
     </linearGradient>
-    <linearGradient id="violetFade" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0"/>
-      <stop offset="25%" stop-color="#a78bfa" stop-opacity="0.65"/>
-      <stop offset="75%" stop-color="#c084fc" stop-opacity="0.65"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22d3ee"/>
+      <stop offset="55%" stop-color="#a78bfa"/>
+      <stop offset="100%" stop-color="#34d399"/>
     </linearGradient>
     <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
       <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
     </radialGradient>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.8" opacity="0.45"/>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.4"/>
     </pattern>
     <clipPath id="cardClip">
       <rect x="2" y="2" width="1196" height="316" rx="18"/>
@@ -39,14 +36,12 @@
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .wave1 { stroke-dasharray: 18 8; animation: flow 3.5s linear infinite; }
-      .wave2 { stroke-dasharray: 10 10; animation: flowRev 5s linear infinite; }
       .pulse { animation: blink 2.2s ease-in-out infinite; }
-      .nodePulse { animation: nodeGlow 3s ease-in-out infinite; }
-      @keyframes flow { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -104; } }
-      @keyframes flowRev { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 100; } }
+      .scan { stroke-dasharray: 6 6; animation: dashMove 2.4s linear infinite; }
+      .dotPulse { animation: dotBeat 2.8s ease-in-out infinite; }
       @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-      @keyframes nodeGlow { 0%, 100% { r: 4.5; opacity: 0.95; } 50% { r: 6.5; opacity: 0.45; } }
+      @keyframes dashMove { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
+      @keyframes dotBeat { 0%, 100% { r: 4.5; opacity: 1; } 50% { r: 7; opacity: 0.45; } }
     </style>
   </defs>
 
@@ -54,67 +49,66 @@
     <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#bg)"/>
     <rect x="2" y="2" width="1196" height="316" fill="url(#grid)"/>
 
-    <!-- Ambient Glows -->
-    <circle cx="990" cy="85" r="240" fill="url(#glowCyan)"/>
-    <circle cx="210" cy="275" r="220" fill="url(#glowViolet)"/>
+    <circle cx="980" cy="140" r="240" fill="url(#glowCyan)"/>
+    <circle cx="190" cy="270" r="210" fill="url(#glowViolet)"/>
 
-    <!-- Right-side Neural / Computer Vision Mesh -->
-    <g stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.2" fill="none">
-      <line x1="860" y1="88" x2="940" y2="66"/>
-      <line x1="940" y1="66" x2="1035" y2="95"/>
-      <line x1="1035" y1="95" x2="1120" y2="74"/>
-      <line x1="860" y1="88" x2="915" y2="152"/>
-      <line x1="915" y1="152" x2="1008" y2="144"/>
-      <line x1="1008" y1="144" x2="1095" y2="160"/>
-      <line x1="940" y1="66" x2="1008" y2="144"/>
-      <line x1="1035" y1="95" x2="1008" y2="144"/>
-      <line x1="1035" y1="95" x2="1095" y2="160"/>
-      <line x1="915" y1="152" x2="975" y2="208"/>
-      <line x1="1008" y1="144" x2="975" y2="208"/>
-      <line x1="1008" y1="144" x2="1070" y2="212"/>
-      <line x1="1095" y1="160" x2="1070" y2="212"/>
-    </g>
-    <g>
-      <circle cx="860" cy="88" r="3.5" fill="#38bdf8" opacity="0.7"/>
-      <circle cx="940" cy="66" r="4.5" fill="#a78bfa" class="nodePulse"/>
-      <circle cx="1035" cy="95" r="4.5" fill="#22d3ee" class="nodePulse"/>
-      <circle cx="1120" cy="74" r="3" fill="#34d399" opacity="0.75"/>
-      <circle cx="915" cy="152" r="3.5" fill="#38bdf8" opacity="0.75"/>
-      <circle cx="1008" cy="144" r="5" fill="#34d399" class="nodePulse"/>
-      <circle cx="1095" cy="160" r="3.5" fill="#a78bfa" opacity="0.8"/>
-      <circle cx="975" cy="208" r="3" fill="#22d3ee" opacity="0.65"/>
-      <circle cx="1070" cy="212" r="3.5" fill="#f472b6" opacity="0.7"/>
-    </g>
-
-    <!-- Animated EEG Signal Waves -->
-    <path d="M 0 226 Q 45 226 70 214 T 130 228 T 185 196 T 235 236 T 305 218 T 370 226 T 435 190 T 490 240 T 565 218 T 635 226 T 700 198 T 760 234 T 830 216 T 900 226 T 965 192 T 1025 238 T 1100 218 T 1200 226"
-          fill="none" stroke="url(#cyanFade)" stroke-width="2.2" class="wave1"/>
-    <path d="M 0 238 Q 60 220 120 238 T 240 238 T 360 238 T 480 238 T 600 238 T 720 238 T 840 238 T 960 238 T 1080 238 T 1200 238"
-          fill="none" stroke="url(#violetFade)" stroke-width="1.6" class="wave2"/>
-
-    <!-- Top Status Pills -->
-    <rect x="44" y="24" width="278" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <!-- Top Pills -->
+    <rect x="44" y="24" width="308" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
     <circle cx="62" cy="38" r="4.5" fill="#34d399" class="pulse"/>
-    <text x="76" y="42" class="mono" font-size="11.5" fill="#cbd5e1" letter-spacing="1.1">SIGNAL ACTIVE · BENGALURU, IN</text>
+    <text x="76" y="42" class="mono" font-size="11.5" fill="#cbd5e1" letter-spacing="1">AI / ML RESEARCH · BENGALURU, IN</text>
 
     <rect x="928" y="24" width="228" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
     <text x="948" y="42" class="mono" font-size="11.5" fill="#38bdf8" letter-spacing="0.8">cmyuktha.netlify.app ↗</text>
 
-    <!-- Main Hero Text -->
-    <text x="46" y="124" class="sans" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="2">C M YUKTHA</text>
-    <text x="48" y="158" class="mono" font-size="14.5" font-weight="600" fill="#38bdf8" letter-spacing="1.6">AI / ML  ·  COMPUTER VISION  ·  EEG / BCI  ·  FULL-STACK</text>
-    <text x="48" y="188" class="sans" font-size="16.5" fill="#94a3b8">Building intelligent systems that survive real sensors, real models, and real users.</text>
+    <!-- Left Typography Zone (clean, zero overlap) -->
+    <text x="46" y="120" class="sans" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="2">C M YUKTHA</text>
+    <text x="48" y="154" class="mono" font-size="13.5" font-weight="600" fill="#38bdf8" letter-spacing="1.4">GUI AGENTS  ·  EVAL VALIDITY  ·  COMPUTER VISION  ·  VLMs</text>
+    <text x="48" y="188" class="sans" font-size="16" fill="#cbd5e1">Designing reliable autonomous agents, statistically rigorous LLM</text>
+    <text x="48" y="212" class="sans" font-size="16" fill="#94a3b8">evaluation audits, and low-latency multimodal vision systems.</text>
 
-    <!-- Bottom Telemetry Strip -->
-    <line x1="44" y1="262" x2="1156" y2="262" stroke="#1e293b" stroke-width="1"/>
-    <text x="48" y="292" class="mono" font-size="12" fill="#22d3ee" font-weight="700">CH-01</text>
-    <text x="100" y="292" class="mono" font-size="12" fill="#cbd5e1">EEG × FACIAL BEHAVIOR</text>
+    <!-- Right-Side Custom Visual: Conformal Risk & Pareto Frontier Card -->
+    <g transform="translate(768, 72)">
+      <rect x="0" y="0" width="388" height="172" rx="14" fill="#080e1d" stroke="#1e293b" stroke-width="1.2"/>
+      <text x="18" y="24" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1">CONFORMAL FRONTIER // ACC vs. COST</text>
+      <text x="330" y="24" class="mono" font-size="10.5" fill="#34d399">95% CI</text>
 
-    <text x="408" y="292" class="mono" font-size="12" fill="#a78bfa" font-weight="700">CH-02</text>
-    <text x="460" y="292" class="mono" font-size="12" fill="#cbd5e1">DIFFUSION + REAL-TIME CV</text>
+      <!-- Axes -->
+      <line x1="28" y1="138" x2="366" y2="138" stroke="#334155" stroke-width="1"/>
+      <line x1="28" y1="40" x2="28" y2="138" stroke="#334155" stroke-width="1"/>
 
-    <text x="795" y="292" class="mono" font-size="12" fill="#34d399" font-weight="700">CH-03</text>
-    <text x="847" y="292" class="mono" font-size="12" fill="#cbd5e1">MULTIMODAL VLM + YOLOV8</text>
+      <!-- Shaded Confidence Band -->
+      <path d="M 32 126 C 95 112, 160 72, 235 56 C 290 45, 330 43, 362 42 L 362 66 C 330 68, 290 72, 235 84 C 165 98, 100 124, 32 134 Z" fill="url(#bandFill)"/>
+
+      <!-- Pareto / Calibration Curve -->
+      <path d="M 32 130 C 95 118, 160 84, 235 68 C 290 57, 330 55, 362 54" fill="none" stroke="url(#curveGrad)" stroke-width="2.6" stroke-linecap="round"/>
+
+      <!-- Conformal Risk Threshold Line -->
+      <line x1="210" y1="40" x2="210" y2="138" stroke="#a78bfa" stroke-width="1.3" class="scan"/>
+      <text x="218" y="54" class="mono" font-size="10" fill="#a78bfa">tau_CRC</text>
+
+      <!-- Highlighted Operating Point -->
+      <circle cx="210" cy="73" r="4.5" fill="#34d399" class="dotPulse"/>
+      <circle cx="115" cy="108" r="3" fill="#22d3ee"/>
+      <circle cx="315" cy="56" r="3" fill="#a78bfa"/>
+
+      <!-- Mini Telemetry Footer -->
+      <text x="18" y="158" class="mono" font-size="10" fill="#94a3b8">IG-GRPO · 66.1x fewer tokens</text>
+      <text x="232" y="158" class="mono" font-size="10" fill="#38bdf8">alpha >= 0.70 gate</text>
+    </g>
+
+    <!-- Bottom 4-Project Track Bar -->
+    <line x1="44" y1="264" x2="1156" y2="264" stroke="#1e293b" stroke-width="1"/>
+    <text x="46" y="294" class="mono" font-size="11.5" fill="#22d3ee" font-weight="700">01</text>
+    <text x="70" y="294" class="mono" font-size="11.5" fill="#e2e8f0">HOVERDELTA++</text>
+
+    <text x="320" y="294" class="mono" font-size="11.5" fill="#a78bfa" font-weight="700">02</text>
+    <text x="344" y="294" class="mono" font-size="11.5" fill="#e2e8f0">EVAL-VALIDITY</text>
+
+    <text x="615" y="294" class="mono" font-size="11.5" fill="#34d399" font-weight="700">03</text>
+    <text x="639" y="294" class="mono" font-size="11.5" fill="#e2e8f0">GLAMFIT VTON</text>
+
+    <text x="905" y="294" class="mono" font-size="11.5" fill="#f472b6" font-weight="700">04</text>
+    <text x="929" y="294" class="mono" font-size="11.5" fill="#e2e8f0">NUTRIAI + EEGAI</text>
   </g>
 
   <rect x="2" y="2" width="1196" height="316" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
