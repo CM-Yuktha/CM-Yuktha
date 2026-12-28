@@ -7,7 +7,7 @@
 <br/>
 
 <p align="center">
-  <img src="./assets/craft.svg?v=2" alt="Core AI/ML Craft" width="100%" />
+  <img src="./assets/craft.svg" alt="Core AI/ML Craft" width="100%" />
 </p>
 
 <br/>
