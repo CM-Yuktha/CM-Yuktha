@@ -1,78 +1,91 @@
-<div align="center">
+<p align="center">
+  <a href="https://cmyuktha.netlify.app">
+    <img src="./assets/hero.svg" alt="C M Yuktha — AI/ML, Computer Vision, EEG/BCI, Full-Stack" width="100%" />
+  </a>
+</p>
 
-# C M Yuktha
+<p align="center">
+  <a href="https://cmyuktha.netlify.app"><img src="https://img.shields.io/badge/Portfolio-cmyuktha.netlify.app-0ea5e9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://github.com/CM-Yuktha?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore_Builds-7c3aed?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+  <a href="https://glam-fit-virtual-try-on-a2ch-83evjqi57-cm-yukthas-projects.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-GlamFit_AI-10b981?style=for-the-badge&logo=sparkles&logoColor=white" alt="GlamFit Live Demo" /></a>
+</p>
 
-**AI / ML &nbsp;·&nbsp; Computer Vision &nbsp;·&nbsp; Biosignals (EEG/BCI) &nbsp;·&nbsp; Full-Stack Systems**
+<br/>
 
-Bengaluru, India &nbsp;·&nbsp; [Portfolio — cmyuktha.netlify.app](https://cmyuktha.netlify.app)
+```text
+$ whoami
+> C M Yuktha — AI/ML & Computer Vision Builder (Bengaluru, India)
+> Obsessed with systems where models meet messy real-world signals:
+  brainwaves, facial landmarks, diffusion pipelines, and multimodal VLMs.
+> Status: Open to AI/ML Engineering roles, research collabs & ambitious builds.
+```
 
-*I build end-to-end intelligent systems — from raw sensors, vision models, and VLMs to low-latency web apps people can actually use.*
+<br/>
 
-</div>
-
----
-
-### What I Actually Build
-
-I prefer problems where the model has to survive contact with real data, real hardware, and real users — not just notebook benchmarks.
-
-#### 01. [EEGAI](https://github.com/CM-Yuktha/EEGAI) — Brain Signals × Physical Behavior
-> *Does real-time EEG from a consumer headset reliably correlate with micro-expressions and movement?*
-- **Offline research pipeline:** Muse S Athena (`muselsl` / `pylsl`) ingestion, MediaPipe facial tracking, feature extraction, and `scikit-learn` correlation modeling.
-- **Live sync & replay app:** `FastAPI` backend streaming synchronized EEG + video into a `React` / `TypeScript` / `Vite` + `uPlot` dashboard for real-time inspection.
-- **Stack:** `Python` `FastAPI` `MediaPipe` `scikit-learn` `LSL` `React` `TypeScript` `uPlot`
-
-#### 02. [GlamFit — Virtual Try-On](https://github.com/CM-Yuktha/GlamFit-Virtual-Try-On) — Diffusion + Real-Time CV
-> *Dual-pipeline AI styling: realistic garment transfer and instant facial makeup overlay in one app.*
-- **Garment try-on:** `IDM-VTON` diffusion pipeline orchestrated via Gradio / Hugging Face Spaces.
-- **Makeup try-on:** Dedicated `FastAPI` + `MediaPipe` landmark service for real-time cosmetic rendering.
-- **Frontend:** `Next.js 15` / `React 19` / `TypeScript` — [Live Demo](https://glam-fit-virtual-try-on-a2ch-83evjqi57-cm-yukthas-projects.vercel.app/)
-- **Stack:** `Next.js` `TypeScript` `FastAPI` `MediaPipe` `IDM-VTON` `Gradio`
-
-#### 03. [NutriAI (Āhāra-Viśleṣaṇam)](https://github.com/CM-Yuktha/NutriAI) — Multimodal Food Intelligence
-> *Snap a meal, get micro/macro breakdowns, track patterns, and receive personalized diet guidance.*
-- **Multimodal pipeline:** `Gemini VLM` + optional `YOLOv8` detection with multi-provider LLM fallback (`Groq`, `OpenAI`, `Anthropic`).
-- **Full-stack platform:** `React 18`, `TypeScript`, `Tailwind`, `Express`, `PostgreSQL` + `Drizzle ORM`.
-- **Stack:** `Gemini VLM` `YOLOv8` `TypeScript` `React` `Express` `PostgreSQL` `Drizzle`
-
----
-
-### Technical Toolkit
+### Featured Builds
 
 <table>
   <tr>
-    <td><strong>AI / ML & Vision</strong></td>
-    <td>PyTorch · scikit-learn · YOLOv8 · MediaPipe · Diffusion Models (IDM-VTON) · Vision LLMs (Gemini, OpenAI, Groq, Anthropic)</td>
-  </tr>
-  <tr>
-    <td><strong>Signal & Data</strong></td>
-    <td>EEG / BCI Processing · Muse S Athena · muselsl · pylsl · Real-Time Stream Synchronization</td>
-  </tr>
-  <tr>
-    <td><strong>Systems & Web</strong></td>
-    <td>Python · TypeScript · JavaScript · Java · FastAPI · Next.js · React · Express · PostgreSQL · Drizzle · Tailwind</td>
+    <td width="33.3%" valign="top">
+      <h3>01 · <a href="https://github.com/CM-Yuktha/EEGAI">EEGAI</a></h3>
+      <p><sub><b>BRAIN SIGNALS × PHYSICAL BEHAVIOR</b></sub></p>
+      <p>Tests whether live EEG from a <b>Muse S Athena</b> headset correlates with facial expressions and body movements.</p>
+      <p>Includes an offline <b>MediaPipe + scikit-learn</b> research pipeline and a live <b>FastAPI + React + uPlot</b> sync/replay studio.</p>
+      <p><code>Python</code> <code>FastAPI</code> <code>MediaPipe</code> <code>scikit-learn</code> <code>LSL</code> <code>uPlot</code></p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>02 · <a href="https://github.com/CM-Yuktha/GlamFit-Virtual-Try-On">GlamFit</a></h3>
+      <p><sub><b>DIFFUSION + REAL-TIME CV STYLING</b></sub></p>
+      <p>Dual-pipeline virtual try-on combining <b>IDM-VTON</b> garment transfer with real-time <b>MediaPipe</b> facial makeup rendering.</p>
+      <p>Orchestrates a <b>Next.js 15</b> frontend with a dedicated <b>FastAPI</b> vision backend and Gradio inference.</p>
+      <p><code>Next.js</code> <code>IDM-VTON</code> <code>MediaPipe</code> <code>FastAPI</code> <code>TypeScript</code></p>
+    </td>
+    <td width="33.3%" valign="top">
+      <h3>03 · <a href="https://github.com/CM-Yuktha/NutriAI">NutriAI</a></h3>
+      <p><sub><b>MULTIMODAL FOOD INTELLIGENCE</b></sub></p>
+      <p><i>Āhāra-Viśleṣaṇam</i> — snap a meal photo to break down micro &amp; macro nutrients, track trends, and get tailored diet feedback.</p>
+      <p>Pairs <b>Gemini VLM</b> and optional <b>YOLOv8</b> detection with multi-LLM fallback and <b>PostgreSQL</b>.</p>
+      <p><code>Gemini VLM</code> <code>YOLOv8</code> <code>React</code> <code>Express</code> <code>PostgreSQL</code></p>
+    </td>
   </tr>
 </table>
 
----
+<br/>
 
-### Focus & Signal
+<p align="center">
+  <img src="./assets/architecture.svg" alt="End-to-End AI Engineering Pipeline" width="100%" />
+</p>
 
-<details>
-<summary><strong>What I'm optimizing for right now</strong></summary>
+<br/>
 
-- Turning research prototypes into **reproducible, well-documented systems** with real-time UIs.
-- Deeper work in **multimodal ML, applied computer vision, and brain-computer interfaces**.
-- **Open to AI/ML Engineering roles, research collaborations, and ambitious builds.**
+### Stack & Signal
 
-</details>
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-0b1120?style=flat-square&logo=python&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/PyTorch-0b1120?style=flat-square&logo=pytorch&logoColor=f97316" />
+  <img src="https://img.shields.io/badge/scikit--learn-0b1120?style=flat-square&logo=scikitlearn&logoColor=fb923c" />
+  <img src="https://img.shields.io/badge/MediaPipe-0b1120?style=flat-square&logo=google&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/YOLOv8-0b1120?style=flat-square&logo=yolo&logoColor=a78bfa" />
+  <img src="https://img.shields.io/badge/Gemini_VLM-0b1120?style=flat-square&logo=googlegemini&logoColor=60a5fa" />
+  <img src="https://img.shields.io/badge/IDM--VTON-0b1120?style=flat-square&logo=huggingface&logoColor=facc15" />
+  <img src="https://img.shields.io/badge/EEG_%2F_BCI-0b1120?style=flat-square&logo=sparkpost&logoColor=34d399" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-0b1120?style=flat-square&logo=typescript&logoColor=38bdf8" />
+  <img src="https://img.shields.io/badge/Next.js-0b1120?style=flat-square&logo=nextdotjs&logoColor=f8fafc" />
+  <img src="https://img.shields.io/badge/React-0b1120?style=flat-square&logo=react&logoColor=22d3ee" />
+  <img src="https://img.shields.io/badge/FastAPI-0b1120?style=flat-square&logo=fastapi&logoColor=34d399" />
+  <img src="https://img.shields.io/badge/Express-0b1120?style=flat-square&logo=express&logoColor=cbd5e1" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0b1120?style=flat-square&logo=postgresql&logoColor=60a5fa" />
+  <img src="https://img.shields.io/badge/Drizzle-0b1120?style=flat-square&logo=drizzle&logoColor=a3e635" />
+  <img src="https://img.shields.io/badge/Java-0b1120?style=flat-square&logo=openjdk&logoColor=fb7185" />
+</p>
 
----
+<br/>
 
 <div align="center">
-
-**Hiring for AI/ML or building something weird and hard?**
-
-Check out **[cmyuktha.netlify.app](https://cmyuktha.netlify.app)** · Star a repo if it caught your eye · Open an issue if you want to build together.
-
+  <sub>
+    Hiring for <b>AI / ML Engineering</b> or building something ambitious?
+    Explore <a href="https://cmyuktha.netlify.app"><b>cmyuktha.netlify.app</b></a> — or drop a ⭐ on a repo that caught your eye.
+  </sub>
 </div>
