@@ -1,115 +1,138 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="100%" role="img" aria-label="C M Yuktha — AI/ML Research Engineer: GUI Agents, Eval Validity, Computer Vision">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="100%" role="img" aria-label="C M Yuktha — AI, ML, Agents, Evals, Computer Vision">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#050811"/>
-      <stop offset="55%" stop-color="#0b1120"/>
-      <stop offset="100%" stop-color="#0f172a"/>
+      <stop offset="0%" stop-color="#05050a"/>
+      <stop offset="55%" stop-color="#0a0c18"/>
+      <stop offset="100%" stop-color="#110c1f"/>
     </linearGradient>
-    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="60%" stop-color="#e0f2fe"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#e0e7ff"/>
+      <stop offset="100%" stop-color="#818cf8"/>
     </linearGradient>
-    <linearGradient id="bandFill" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.26"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.04"/>
+    <linearGradient id="arc1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.1"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#f472b6" stop-opacity="0.15"/>
     </linearGradient>
-    <linearGradient id="curveGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#22d3ee"/>
-      <stop offset="55%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#34d399"/>
+    <linearGradient id="arc2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.15"/>
     </linearGradient>
-    <radialGradient id="glowCyan" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.2"/>
       <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowViolet" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
-      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#1e293b" stroke-width="0.7" opacity="0.4"/>
-    </pattern>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="316" rx="18"/>
+    <clipPath id="frame">
+      <rect x="2" y="2" width="1196" height="336" rx="20"/>
     </clipPath>
     <style>
       .sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
       .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
-      .pulse { animation: blink 2.2s ease-in-out infinite; }
-      .scan { stroke-dasharray: 6 6; animation: dashMove 2.4s linear infinite; }
-      .dotPulse { animation: dotBeat 2.8s ease-in-out infinite; }
-      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
-      @keyframes dashMove { from { stroke-dashoffset: 24; } to { stroke-dashoffset: 0; } }
-      @keyframes dotBeat { 0%, 100% { r: 4.5; opacity: 1; } 50% { r: 7; opacity: 0.45; } }
+      .flowA { stroke-dasharray: 8 10; animation: moveA 3.2s linear infinite; }
+      .flowB { stroke-dasharray: 5 9; animation: moveB 4.4s linear infinite; }
+      .c1 { animation: cellPulse 3.6s ease-in-out infinite; }
+      .c2 { animation: cellPulse 4.2s ease-in-out 0.8s infinite; }
+      .c3 { animation: cellPulse 3.1s ease-in-out 1.5s infinite; }
+      .c4 { animation: cellPulse 4.8s ease-in-out 0.4s infinite; }
+      .nodeB { animation: nBeat 2.8s ease-in-out infinite; }
+      @keyframes moveA { from { stroke-dashoffset: 36; } to { stroke-dashoffset: 0; } }
+      @keyframes moveB { from { stroke-dashoffset: 0; } to { stroke-dashoffset: 28; } }
+      @keyframes cellPulse { 0%, 100% { opacity: 0.92; } 50% { opacity: 0.22; } }
+      @keyframes nBeat { 0%, 100% { r: 4.5; opacity: 1; } 50% { r: 7; opacity: 0.4; } }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="1196" height="316" rx="18" fill="url(#bg)"/>
-    <rect x="2" y="2" width="1196" height="316" fill="url(#grid)"/>
+  <g clip-path="url(#frame)">
+    <rect x="2" y="2" width="1196" height="336" rx="20" fill="url(#bg)"/>
 
-    <circle cx="980" cy="140" r="240" fill="url(#glowCyan)"/>
-    <circle cx="190" cy="270" r="210" fill="url(#glowViolet)"/>
+    <!-- Luminous Ambient Orbs -->
+    <circle cx="940" cy="110" r="260" fill="url(#orb1)"/>
+    <circle cx="1090" cy="260" r="200" fill="url(#orb2)"/>
+    <circle cx="720" cy="270" r="190" fill="url(#orb3)"/>
 
-    <!-- Top Pills -->
-    <rect x="44" y="24" width="308" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-    <circle cx="62" cy="38" r="4.5" fill="#34d399" class="pulse"/>
-    <text x="76" y="42" class="mono" font-size="11.5" fill="#cbd5e1" letter-spacing="1">AI / ML RESEARCH · BENGALURU, IN</text>
-
-    <rect x="928" y="24" width="228" height="28" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
-    <text x="948" y="42" class="mono" font-size="11.5" fill="#38bdf8" letter-spacing="0.8">cmyuktha.netlify.app ↗</text>
-
-    <!-- Left Typography Zone (clean, zero overlap) -->
-    <text x="46" y="120" class="sans" font-size="54" font-weight="800" fill="url(#titleGrad)" letter-spacing="2">C M YUKTHA</text>
-    <text x="48" y="154" class="mono" font-size="13.5" font-weight="600" fill="#38bdf8" letter-spacing="1.4">GUI AGENTS  ·  EVAL VALIDITY  ·  COMPUTER VISION  ·  VLMs</text>
-    <text x="48" y="188" class="sans" font-size="16" fill="#cbd5e1">Designing reliable autonomous agents, statistically rigorous LLM</text>
-    <text x="48" y="212" class="sans" font-size="16" fill="#94a3b8">evaluation audits, and low-latency multimodal vision systems.</text>
-
-    <!-- Right-Side Custom Visual: Conformal Risk & Pareto Frontier Card -->
-    <g transform="translate(768, 72)">
-      <rect x="0" y="0" width="388" height="172" rx="14" fill="#080e1d" stroke="#1e293b" stroke-width="1.2"/>
-      <text x="18" y="24" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1">CONFORMAL FRONTIER // ACC vs. COST</text>
-      <text x="330" y="24" class="mono" font-size="10.5" fill="#34d399">95% CI</text>
-
-      <!-- Axes -->
-      <line x1="28" y1="138" x2="366" y2="138" stroke="#334155" stroke-width="1"/>
-      <line x1="28" y1="40" x2="28" y2="138" stroke="#334155" stroke-width="1"/>
-
-      <!-- Shaded Confidence Band -->
-      <path d="M 32 126 C 95 112, 160 72, 235 56 C 290 45, 330 43, 362 42 L 362 66 C 330 68, 290 72, 235 84 C 165 98, 100 124, 32 134 Z" fill="url(#bandFill)"/>
-
-      <!-- Pareto / Calibration Curve -->
-      <path d="M 32 130 C 95 118, 160 84, 235 68 C 290 57, 330 55, 362 54" fill="none" stroke="url(#curveGrad)" stroke-width="2.6" stroke-linecap="round"/>
-
-      <!-- Conformal Risk Threshold Line -->
-      <line x1="210" y1="40" x2="210" y2="138" stroke="#a78bfa" stroke-width="1.3" class="scan"/>
-      <text x="218" y="54" class="mono" font-size="10" fill="#a78bfa">tau_CRC</text>
-
-      <!-- Highlighted Operating Point -->
-      <circle cx="210" cy="73" r="4.5" fill="#34d399" class="dotPulse"/>
-      <circle cx="115" cy="108" r="3" fill="#22d3ee"/>
-      <circle cx="315" cy="56" r="3" fill="#a78bfa"/>
-
-      <!-- Mini Telemetry Footer -->
-      <text x="18" y="158" class="mono" font-size="10" fill="#94a3b8">IG-GRPO · 66.1x fewer tokens</text>
-      <text x="232" y="158" class="mono" font-size="10" fill="#38bdf8">alpha >= 0.70 gate</text>
+    <!-- Subtle Dot Matrix Texture -->
+    <g fill="#475569" opacity="0.22">
+      <circle cx="56" cy="48" r="1.2"/><circle cx="96" cy="48" r="1.2"/><circle cx="136" cy="48" r="1.2"/>
+      <circle cx="56" cy="292" r="1.2"/><circle cx="96" cy="292" r="1.2"/><circle cx="136" cy="292" r="1.2"/>
     </g>
 
-    <!-- Bottom 4-Project Track Bar -->
-    <line x1="44" y1="264" x2="1156" y2="264" stroke="#1e293b" stroke-width="1"/>
-    <text x="46" y="294" class="mono" font-size="11.5" fill="#22d3ee" font-weight="700">01</text>
-    <text x="70" y="294" class="mono" font-size="11.5" fill="#e2e8f0">HOVERDELTA++</text>
+    <!-- Right-Side Artistic Neural + Attention Matrix Sculpture -->
+    <g transform="translate(690, 38)">
+      <!-- Flowing Attention Arcs -->
+      <path d="M 20 210 C 110 40, 250 40, 340 130" fill="none" stroke="url(#arc1)" stroke-width="2" class="flowA"/>
+      <path d="M 40 240 C 140 160, 240 230, 390 90" fill="none" stroke="url(#arc2)" stroke-width="1.8" class="flowB"/>
+      <path d="M 65 80 C 180 180, 290 120, 440 215" fill="none" stroke="url(#arc1)" stroke-width="1.4" opacity="0.7"/>
+      <path d="M 15 140 C 160 110, 300 220, 455 150" fill="none" stroke="url(#arc2)" stroke-width="1.3" opacity="0.65"/>
 
-    <text x="320" y="294" class="mono" font-size="11.5" fill="#a78bfa" font-weight="700">02</text>
-    <text x="344" y="294" class="mono" font-size="11.5" fill="#e2e8f0">EVAL-VALIDITY</text>
+      <!-- 5x5 Transformer Attention Matrix (Glowing Glass Card) -->
+      <g transform="translate(175, 42)">
+        <rect x="-14" y="-14" width="188" height="188" rx="18" fill="#070914" fill-opacity="0.78" stroke="#312e81" stroke-width="1.2"/>
+        <!-- Row 1 -->
+        <rect x="0" y="0" width="26" height="26" rx="6" fill="#22d3ee" class="c1"/>
+        <rect x="33" y="0" width="26" height="26" rx="6" fill="#6366f1" opacity="0.35"/>
+        <rect x="66" y="0" width="26" height="26" rx="6" fill="#818cf8" class="c3"/>
+        <rect x="99" y="0" width="26" height="26" rx="6" fill="#1e293b" opacity="0.5"/>
+        <rect x="132" y="0" width="26" height="26" rx="6" fill="#ec4899" opacity="0.28"/>
+        <!-- Row 2 -->
+        <rect x="0" y="33" width="26" height="26" rx="6" fill="#38bdf8" opacity="0.3"/>
+        <rect x="33" y="33" width="26" height="26" rx="6" fill="#818cf8" class="c2"/>
+        <rect x="66" y="33" width="26" height="26" rx="6" fill="#22d3ee" opacity="0.45"/>
+        <rect x="99" y="33" width="26" height="26" rx="6" fill="#a855f7" class="c4"/>
+        <rect x="132" y="33" width="26" height="26" rx="6" fill="#1e293b" opacity="0.45"/>
+        <!-- Row 3 -->
+        <rect x="0" y="66" width="26" height="26" rx="6" fill="#1e293b" opacity="0.5"/>
+        <rect x="33" y="66" width="26" height="26" rx="6" fill="#34d399" class="c3"/>
+        <rect x="66" y="66" width="26" height="26" rx="6" fill="#f472b6" class="c1"/>
+        <rect x="99" y="66" width="26" height="26" rx="6" fill="#38bdf8" opacity="0.55"/>
+        <rect x="132" y="66" width="26" height="26" rx="6" fill="#818cf8" opacity="0.35"/>
+        <!-- Row 4 -->
+        <rect x="0" y="99" width="26" height="26" rx="6" fill="#a855f7" opacity="0.35"/>
+        <rect x="33" y="99" width="26" height="26" rx="6" fill="#1e293b" opacity="0.45"/>
+        <rect x="66" y="99" width="26" height="26" rx="6" fill="#22d3ee" class="c4"/>
+        <rect x="99" y="99" width="26" height="26" rx="6" fill="#34d399" class="c2"/>
+        <rect x="132" y="99" width="26" height="26" rx="6" fill="#f472b6" opacity="0.4"/>
+        <!-- Row 5 -->
+        <rect x="0" y="132" width="26" height="26" rx="6" fill="#1e293b" opacity="0.4"/>
+        <rect x="33" y="132" width="26" height="26" rx="6" fill="#38bdf8" opacity="0.28"/>
+        <rect x="66" y="132" width="26" height="26" rx="6" fill="#6366f1" opacity="0.45"/>
+        <rect x="99" y="132" width="26" height="26" rx="6" fill="#818cf8" opacity="0.55"/>
+        <rect x="132" y="132" width="26" height="26" rx="6" fill="#22d3ee" class="c1"/>
+      </g>
 
-    <text x="615" y="294" class="mono" font-size="11.5" fill="#34d399" font-weight="700">03</text>
-    <text x="639" y="294" class="mono" font-size="11.5" fill="#e2e8f0">GLAMFIT VTON</text>
+      <!-- Floating Neural Nodes -->
+      <circle cx="52" cy="148" r="4.5" fill="#22d3ee" class="nodeB"/>
+      <circle cx="115" cy="86" r="3.5" fill="#a78bfa"/>
+      <circle cx="96" cy="212" r="4" fill="#34d399"/>
+      <circle cx="412" cy="96" r="4.5" fill="#f472b6" class="nodeB"/>
+      <circle cx="436" cy="212" r="3.5" fill="#38bdf8"/>
+      <circle cx="388" cy="236" r="3" fill="#a78bfa"/>
 
-    <text x="905" y="294" class="mono" font-size="11.5" fill="#f472b6" font-weight="700">04</text>
-    <text x="929" y="294" class="mono" font-size="11.5" fill="#e2e8f0">NUTRIAI + EEGAI</text>
+      <text x="176" y="246" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1.8">ATTENTION // POLICY // VISION</text>
+    </g>
+
+    <!-- Left Editorial Typography -->
+    <text x="56" y="88" class="mono" font-size="12" fill="#818cf8" letter-spacing="2.4">BENGALURU · AI / ML ENGINEER</text>
+    <text x="54" y="164" class="sans" font-size="68" font-weight="800" fill="url(#nameGrad)" letter-spacing="2.5">C M YUKTHA</text>
+    <text x="56" y="206" class="sans" font-size="19" fill="#cbd5e1" font-weight="400">Agents, RL, evaluation science &amp; computer vision.</text>
+
+    <!-- Clean Minimal Pill Links -->
+    <rect x="56" y="242" width="218" height="34" rx="17" fill="#0f172a" stroke="#312e81" stroke-width="1.2"/>
+    <text x="78" y="264" class="mono" font-size="12" fill="#38bdf8" letter-spacing="0.6">cmyuktha.netlify.app ↗</text>
+
+    <rect x="288" y="242" width="174" height="34" rx="17" fill="#0f172a" stroke="#1e293b" stroke-width="1.2"/>
+    <circle cx="308" cy="259" r="4" fill="#34d399"/>
+    <text x="322" y="264" class="mono" font-size="11.5" fill="#cbd5e1">OPEN TO ROLES</text>
   </g>
 
-  <rect x="2" y="2" width="1196" height="316" rx="18" fill="none" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="1196" height="336" rx="20" fill="none" stroke="#1e293b" stroke-width="1.5"/>
 </svg>
