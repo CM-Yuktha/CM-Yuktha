@@ -16,7 +16,7 @@
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
-| **[GlamFit Virtual Try-On](https://github.com/CM-Yuktha/GlamFit-Virtual-Try-On)** · [Live ↗](https://glam-fit-virtual-try-on-a2ch-83evjqi57-cm-yukthas-projects.vercel.app/) | Diffusion clothes try-on + real-time facial makeup CV | `Next.js` `FastAPI` `IDM-VTON` `MediaPipe` |
+| **[GlamFit Virtual Try-On](https://github.com/CM-Yuktha/GlamFit-Virtual-Try-On)** · [Live ↗](https://glam-fit-virtual-try-on.vercel.app/) | Diffusion clothes try-on + real-time facial makeup CV | `Next.js` `FastAPI` `IDM-VTON` `MediaPipe` |
 | **[NutriAI (Āhāra-Viśleṣaṇam)](https://github.com/CM-Yuktha/NutriAI)** | Multimodal food recognition, nutrient estimation & diet tracking | `Gemini VLM` `YOLOv8` `React` `PostgreSQL` |
 | **[EEGAI](https://github.com/CM-Yuktha/EEGAI)** | Side exploration syncing Muse S Athena EEG with facial behavior | `Python` `MediaPipe` `scikit-learn` `uPlot` |
 
